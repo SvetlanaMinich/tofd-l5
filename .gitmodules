@@ -1,0 +1,3 @@
+[submodule "escrow-backend-beta"]
+	path = escrow-backend-beta
+	url = https://github.com/foolin1/escrow-backend-beta
